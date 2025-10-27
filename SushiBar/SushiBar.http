@@ -1,0 +1,6 @@
+@SushiBar_HostAddress = http://localhost:5036
+
+GET {{SushiBar_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
